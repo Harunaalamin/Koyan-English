@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ha">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#4f46e5">
+    <title>Koyon English Cikin Hausa</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Splash Screen -->
+    <div class="splash-screen" id="splashScreen">
+        <div class="splash-content">
+            <div class="splash-logo">🇬🇧</div>
+            <h1>Koyon English</h1>
+            <p>Cikin Hausa</p>
+            <div class="splash-loader"></div>
+        </div>
+    </div>
+
+    <!-- Top Navigation -->
+    <nav class="top-nav">
+        <button class="menu-btn" onclick="openMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+        <div class="nav-title">
+            <span>🇬🇧</span>
+            <span>Koyon <strong>English</strong></span>
+        </div>
+        <button class="theme-btn" onclick="changeTheme()">
+            <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+    </nav>
+
+    <!-- Side Menu -->
+    <div class="side-menu" id="sideMenu">
+        <div class="side-menu-overlay" onclick="closeMenu()"></div>
+        <div class="side-menu-content">
+            <div class="side-menu-header">
+                <div>🇬🇧</div>
+                <div>
+                    <h3>Koyon English</h3>
+                    <p>Cikin Hausa</p>
+                </div>
+                <button class="menu-close-btn" onclick="closeMenu()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="side-menu-links">
+                <a href="index.html" class="menu-link active">
+                    <i class="fas fa-home"></i> Shafin Farko
+                </a>
+                <a href="lessons.html" class="menu-link">
+                    <i class="fas fa-book"></i> Darussa
+                </a>
+                <a href="vocabulary.html" class="menu-link">
+                    <i class="fas fa-font"></i> Kalmomi
+                </a>
+                <a href="exercises.html" class="menu-link">
+                    <i class="fas fa-pencil-alt"></i> Aikace-Aikace
+                </a>
+                <a href="quiz.html" class="menu-link">
+                    <i class="fas fa-question-circle"></i> Jarabawa
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <div style="font-size:3rem; margin-bottom:10px;">🇬🇧 🇳🇬</div>
+                <h1>Koyon Turanci Cikin Sauki</h1>
+                <p>Learn English easily with Hausa explanations. Darussa masu sauƙin fahimta daga beginner zuwa advanced.</p>
+                <div class="hero-buttons">
+                    <a href="lessons.html" class="btn btn-primary">
+                        <i class="fas fa-book-open"></i> Fara Koyuwa
+                    </a>
+                    <a href="quiz.html" class="btn btn-outline">
+                        <i class="fas fa-brain"></i> Gwada Kanka
+                    </a>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Darussa</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">1000+</span>
+                    <span class="stat-label">Kalmomi</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Tambayoyi</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Daily Word -->
+        <section class="daily-word">
+            <div class="daily-word-card">
+                <span class="daily-badge">Kalmar Yau</span>
+                <h3 id="dailyEnglish">Hello</h3>
+                <p id="dailyHausa">Sannu / Barka</p>
+                <p class="daily-example" id="dailyExample">Hello, how are you? - Sannu, ya ya kake?</p>
+                <button class="speak-btn" onclick="speakWord('Hello')">
+                    <i class="fas fa-volume-up"></i> Saurari Pronunciation
+                </button>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="categories-section">
+            <h2 class="section-title">Zaɓi Abin Da Kake Son Koya</h2>
+            <div class="categories-grid">
+                <a href="lessons.html" class="category-card">
+                    <div class="category-icon">🔤</div>
+                    <h3>Tushen English</h3>
+                    <p>Alphabet, numbers, greetings</p>
+                </a>
+                <a href="lessons.html" class="category-card">
+                    <div class="category-icon">💬</div>
+                    <h3>Hira ta Yau da Kullum</h3>
+                    <p>Daily conversations</p>
+                </a>
+                <a href="vocabulary.html" class="category-card">
+                    <div class="category-icon">📝</div>
+                    <h3>Kalmomin Aiki</h3>
+                    <p>Verbs da yadda ake amfani</p>
+                </a>
+                <a href="vocabulary.html" class="category-card">
+                    <div class="category-icon">📚</div>
+                    <h3>Suna</h3>
+                    <p>Nouns da kalmomin yau da kullum</p>
+                </a>
+                <a href="exercises.html" class="category-card">
+                    <div class="category-icon">✍️</div>
+                    <h3>Aikace-Aikace</h3>
+                    <p>Practice exercises</p>
+                </a>
+                <a href="quiz.html" class="category-card">
+                    <div class="category-icon">🏆</div>
+                    <h3>Jarabawa</h3>
+                    <p>Test your knowledge</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- Featured Lessons -->
+        <section class="lessons-preview">
+            <div class="section-header">
+                <h2 class="section-title">Shahararrun Darussa</h2>
+                <a href="lessons.html" class="see-all">Duba Duka <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="lessons-list" id="featuredLessons">
+                <!-- JavaScript zai saka darussa -->
+            </div>
+        </section>
+
+        <!-- Tips -->
+        <section class="tips-section">
+            <h2 class="section-title">Shawarwari Masu Amfani</h2>
+            <div class="tips-slider" id="tipsSlider">
+                <div class="tip-card active">
+                    <div style="font-size:2rem;">💡</div>
+                    <p><strong>Koyi kalma 5 kowace rana</strong></p>
+                    <p>Idan ka koyi sababbin kalmomi 5 kullum, cikin wata ɗaya za ka iya sanin kalmomi 150!</p>
+                </div>
+                <div class="tip-card">
+                    <div style="font-size:2rem;">🎯</div>
+                    <p><strong>Saurari waƙoƙin English</strong></p>
+                    <p>Waƙoƙi suna taimakawa wajen sanin yadda ake furta kalmomi.</p>
+                </div>
+                <div class="tip-card">
+                    <div style="font-size:2rem;">📱</div>
+                    <p><strong>Yi amfani da app ɗin mu kullum</strong></p>
+                    <p>Maimaita darussa kullum zai taimaka maka ka koya cikin sauki.</p>
+                </div>
+            </div>
+            <div class="tips-dots">
+                <span class="t-dot active" onclick="showTip(0)"></span>
+                <span class="t-dot" onclick="showTip(1)"></span>
+                <span class="t-dot" onclick="showTip(2)"></span>
+            </div>
+        </section>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="index.html" class="bottom-nav-item active">
+            <i class="fas fa-home"></i><span>Home</span>
+        </a>
+        <a href="lessons.html" class="bottom-nav-item">
+            <i class="fas fa-book"></i><span>Darussa</span>
+        </a>
+        <a href="vocabulary.html" class="bottom-nav-item">
+            <i class="fas fa-font"></i><span>Kalmomi</span>
+        </a>
+        <a href="exercises.html" class="bottom-nav-item">
+            <i class="fas fa-tasks"></i><span>Aiki</span>
+        </a>
+        <a href="quiz.html" class="bottom-nav-item">
+            <i class="fas fa-trophy"></i><span>Gwaji</span>
+        </a>
+    </nav>
+
+    <div class="toast" id="toast"></div>
+    <script src="script.js"></script>
+</body>
+</html>
